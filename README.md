@@ -12,7 +12,7 @@
 **TopBar:** title + Favorites icon with counter  
 
 **List items:** image, name, ID, Favorite icon, Delete icon  
-
+ 
 **Logic:**
 - Paging / lazy loading
 - Add/remove from Favorites

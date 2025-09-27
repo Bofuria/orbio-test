@@ -6,14 +6,14 @@ import com.google.gson.annotations.SerializedName
 data class PokemonListResponse(
     val count: Int,
     val next: String?,
-    val previous: String?,
+    val previous: String?, // url with calculated offset and limit
     val results: List<PokemonBasic>
 )
 
 @Stable
-data class PokemonBasic(
+data class PokemonBasic(  // load this first and then load additional info to ui
     val name: String,
-    val url: String,
+    val url: String, // https://pokeapi.co/api/v2/pokemon/16/ <-- contains details
     val isDeleted: Boolean = false
 ) {
     fun getId(): Int {
